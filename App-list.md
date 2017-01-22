@@ -1,4 +1,4 @@
-## Welcome to a list of 10Centuries social network apps and integrations.
+## A list of 10Centuries social network apps and integrations.
 
 It's important to note that this wiki is simply that, a list of apps and integrations, i.e. not directly-related to this GitHub repo.  The page may disappear as others' more polished efforts arise.
 
