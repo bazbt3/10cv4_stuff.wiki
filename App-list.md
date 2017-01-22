@@ -10,7 +10,8 @@ If you want me to add or correct or edit something, to help edit, or even to tak
 | ---- | --- | ------------ | ---- |
 | Admin. interface | @matigo    | 'Official' general-purpose 'dashboard | https://admin.10centuries.org|
 | Cappucino | @matigo | 'Official' chat web interface | https://chat.10centuries.org |
-| Blurby Bot | @thrrgilag | Telegram messaging and Pushover notifications | https://blurbybot.monkeystew.org/notifications/ |
+| Blurby Bot | @thrrgilag | Pushover notifications | https://blurbybot.monkeystew.org/notifications/ |
+| Blurby Bot | @thrrgilag | Telegram messaging | https://t.me/blurbybot |
 | Macchiato | @jws | iOS app | http://macchiato.10centuries.org |
 | Ristretto | @thedan84 | App | |
 | | @hybotics | Python script | |
