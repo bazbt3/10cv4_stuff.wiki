@@ -2,7 +2,11 @@
 
 It's important to note that this wiki is simply that, a list of apps and integrations, i.e. not directly-related to this GitHub repo.  The page may disappear as others' more polished efforts arise; I'm anticipating it'll happen quickly too.
 
-If you want me to add or correct or edit something, to help edit, or even to take and improve the data, just ask me.  I can be reached at 10C, or here via Issues or the Gitter chat service.
+And here it is, likely to have public editing too (no GitHub login required, as mine requires)!
+
+** http://snipergirl.com/10capps/index.php?title=Main_Page **
+
+If you want me to add or correct or edit something here, to help edit, or even to take and improve the data, just ask me.  I can be reached at 10C, or here via Issues or the Gitter chat service.
 
 ## The list, v0.001 alpha:
 
