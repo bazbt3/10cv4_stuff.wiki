@@ -18,7 +18,7 @@ If you want me to add or correct or edit something here, to help edit, or even t
 | Blurby Bot | @thrrgilag | Telegram messaging | https://t.me/blurbybot |
 | Cat Chat | @tomas | 10C/ADN/pnut timeline display | http://snipergirl.com/catchat |
 | Macchiato | @jws | iOS app | http://macchiato.10centuries.org |
-| Ristretto | @thedan84 | App | |
+| Ristretto | @thedan84 | iOS app | http://ristretto.10centuries.org |
 | | @hybotics | Python code | |
 | | @jussipekonen | Python & Android apps | |
 | 10Cbazbt3 | @bazbt3 | Python 3 proof-of-concept application | https://github.com/bazbt3/10cbazbt3 |
