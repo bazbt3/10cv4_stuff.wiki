@@ -16,11 +16,11 @@ If you want me to add or correct or edit something here, to help edit, or even t
 | Cappucino | @matigo | 'Official' chat web interface | https://chat.10centuries.org |
 | Blurby Bot | @thrrgilag | Pushover notifications | https://blurbybot.monkeystew.org/notifications/ |
 | Blurby Bot | @thrrgilag | Telegram messaging | https://t.me/blurbybot |
-| Catchat | @tomas | 10C/ADN/pnut timeline display | http://snipergirl.com/catchat |
+| Cat Chat | @tomas | 10C/ADN/pnut timeline display | http://snipergirl.com/catchat |
 | Macchiato | @jws | iOS app | http://macchiato.10centuries.org |
 | Ristretto | @thedan84 | App | |
 | | @hybotics | Python code | |
-| | @jussipekonen | Python app | |
+| | @jussipekonen | Python & Android apps | |
 | 10Cbazbt3 | @bazbt3 | Python 3 proof-of-concept application | https://github.com/bazbt3/10cbazbt3 |
 
 Please note that some are created for personal use only and have limited scope (e.g. authentication methods or the interface may require polish before release.) 
