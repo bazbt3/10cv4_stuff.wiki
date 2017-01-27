@@ -41,7 +41,8 @@ etc.
 
 `1. One.`  
 `1. Two.`  
-`1. Three.`  
+`1. Three.`
+
 1. One.
 1. Two.
 1. Three.
@@ -50,7 +51,8 @@ etc.
 
 `* List item.`
 `* Another.`
-`* More!`  
+`* More!`
+
 * List item.
 * Another.
 * More!
