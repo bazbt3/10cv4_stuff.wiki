@@ -15,7 +15,7 @@ Leave a blank line in between paragraphs, the text will run together otherwise.
 **bold**
 
 `***italic bold***`  
-**bold**
+***bold***
 
 `---` (horizontal line)  
 ---
@@ -25,11 +25,11 @@ Leave a blank line in between paragraphs, the text will run together otherwise.
 `# Heading 1`  
 # Heading 1
 
-`# Heading 2`  
-# Heading 2
+`## Heading 2`  
+## Heading 2
 
-`# Heading 3`  
-# Heading 3
+`### Heading 3`  
+### Heading 3
 
 etc.
 
@@ -49,8 +49,8 @@ etc.
 
 ### Un-numbered list items:
 
-`* List item.`
-`* Another.`
+`* List item.`  
+`* Another.`  
 `* More!`
 
 * List item.
