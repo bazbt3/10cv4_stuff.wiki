@@ -23,7 +23,7 @@ If you want me to add or correct or edit something here, to help edit, or even t
 | | @hybotics | Python code | |
 | | @jussipekonen | Python & Android apps | |
 | 10Cbazbt3 | @bazbt3 | Python 3 proof-of-concept application | https://github.com/bazbt3/10cbazbt3 |
-| 10C Posting | @alexk | iOS Workflow to post to 10C | https://workflow.is/workflows/c27bfc242b7f4925b7912540b6403fcb |
+| 10C Posting | @alexk | iOS Workflow to post & link-share to 10C | https://workflow.is/workflows/0057645782684c9d9fd040813bb7e841 |
 
 Please note that some are created for personal use only and have limited scope (e.g. authentication methods or the interface may require polish before release.) 
 
