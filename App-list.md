@@ -13,7 +13,7 @@ If you want me to add or correct or edit something here, to help edit, or even t
 | Name | By  | What it does | Link |
 | ---- | --- | ------------ | ---- |
 | Admin. interface | @matigo    | 'Official' general-purpose 'dashboard | https://admin.10centuries.org|
-| Cappucino | @matigo | 'Official' chat web interface | https://chat.10centuries.org |
+| Cappuccino | @matigo | 'Official' chat web interface | https://chat.10centuries.org |
 | Blurby Bot | @thrrgilag | Pushover notifications | https://blurbybot.monkeystew.org/notifications/ |
 | Blurby Bot | @thrrgilag | Telegram messaging | https://t.me/blurbybot |
 | Cat Chat | @tomas | 10C/ADN/pnut timeline display | http://snipergirl.com/catchat |
