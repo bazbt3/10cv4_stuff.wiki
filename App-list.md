@@ -1,14 +1,14 @@
 ## A list of 10Centuries social network apps and integrations.
 
-It's important to note that this wiki is simply that, a list of apps and integrations, i.e. not directly-related to this GitHub repo.  The page may disappear as others' more polished efforts arise; I'm anticipating it'll happen quickly too.
+This wiki is currently simply a list of apps and integrations.  The page may disappear as others' more polished efforts arise; I'm anticipating it'll happen quickly too.
 
-And here it is, likely to have public editing too (no GitHub login required, as mine requires)!
+And here it is, likely to have public editing too (no GitHub login required, unlike mine.)
 
 ** http://snipergirl.com/10capps/index.php?title=Main_Page **
 
-If you want me to add or correct or edit something here, to help edit, or even to take and improve the data, just ask me.  I can be reached at 10C, or here via Issues or the Gitter chat service.
+If you want me to add or correct or edit something here, to help edit, or even to take and improve the data, just ask me.  I can be reached at 10C, or here via Issues or the [Gitter](https://gitter.im) chat service.
 
-## The list, v0.001 alpha:
+## The list, v0.002 alpha:
 
 | Name | By  | What it does | Link |
 | ---- | --- | ------------ | ---- |
@@ -29,4 +29,6 @@ Please note that some are created for personal use only and have limited scope (
 
 ### Meta:
 
-The table uses GitHub Markdown, not too dissimilar to the regular variant.  Regular spacing is unnecessary, provided that there are at least 3 dashes in each column.
+The table uses [GitHub Markdown](https://guides.github.com/features/mastering-markdown/), not too dissimilar to the regular variant.  Regular spacing is unnecessary, provided that there are at least 3 dashes in each column.
+
+Unfamiliar with editing Wiki?  Here's [help with GitHub's variant.](https://help.github.com/categories/wiki/)
