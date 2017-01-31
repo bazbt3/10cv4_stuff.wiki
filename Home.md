@@ -13,5 +13,5 @@ There's a site blog, the earliest post is perhaps the best place to start: [http
 ## Links:
 
 * [10Centuries](https://10centuries.org/)
-* [An list of apps & services|App-list]
-* [A guide to 10C Markdown|10cmarkdown]
+* [[An list of apps & services|App-list]]
+* [[A guide to 10C Markdown|10cmarkdown]]
