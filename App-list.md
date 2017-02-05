@@ -8,7 +8,7 @@ And here it is, likely to have public editing too (no GitHub login required, unl
 
 If you want me to add or correct or edit something here, to help edit, or even to take and improve the data, just ask me.  I can be reached at 10C, or here via Issues or the [Gitter](https://gitter.im) chat service.
 
-## The list, v0.002 alpha:
+## The list, v0.003 alpha:
 
 | Name | By  | What it does | Link |
 | ---- | --- | ------------ | ---- |
@@ -24,6 +24,8 @@ If you want me to add or correct or edit something here, to help edit, or even t
 | | @jussipekonen | Python & Android apps | |
 | 10Cbazbt3 | @bazbt3 | Python 3 proof-of-concept application | https://github.com/bazbt3/10cbazbt3 |
 | 10C Posting | @alexk | iOS Workflow to post & link-share to 10C | https://workflow.is/workflows/0057645782684c9d9fd040813bb7e841 |
+| 10C Posting | @phoneboy  | iOS Workflow to post to both 10C and pnut.io | https://workflow.is/workflows/6b21652da94d4828aff22035d041c98e |
+| 10C Auth | @phoneboy  | Authorisation token generator for iOS Workflows | https://workflow.is/workflows/4587d27ee2b24489beb4e3a7c3617245 |
 
 Please note that some are created for personal use only and have limited scope (e.g. authentication methods or the interface may require polish before release.) 
 
