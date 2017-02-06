@@ -24,7 +24,7 @@ If you want me to add or correct or edit something here, to help edit, or even t
 | | @jussipekonen | Python & Android apps | |
 | 10Cbazbt3 | @bazbt3 | Python 3 proof-of-concept application | https://github.com/bazbt3/10cbazbt3 |
 | 10C Posting | @alexk | iOS Workflow to post & link-share to 10C | https://workflow.is/workflows/0057645782684c9d9fd040813bb7e841 |
-| 10C & pnut.io Workflows | @phoneboy  | iOS Workflows to post to both 10C and pnut.io | `http://phoneboy.info/1970/01/01/workflows-for-10centuries-and-pnutio |
+| 10C & pnut.io Workflows | @phoneboy  | iOS Workflows to post to both 10C and pnut.io | http://phoneboy.info/1970/01/01/workflows-for-10centuries-and-pnutio |
 
 Please note that some are created for personal use only and have limited scope (e.g. authentication methods or the interface may require polish before release.) 
 
