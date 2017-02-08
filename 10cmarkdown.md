@@ -66,14 +66,24 @@ They're only tricky until the format sticks in memory!
 ### Links:
 
 `[Link descriptive text: this is 10C](https://10centuries.org/)`
+
 [Link descriptive text: this is 10C](https://10centuries.org/)
 
 ### Images:
 
 Link and image codes work almost identically, the exclamation mark differentiates the link to the image which is rendered on the page, from a link to a page or file.
 
-`![Link descriptive text for a picture](http://bazbt3.github.io/images/blog_post_workflow.jpg)`  
+`![Link descriptive text for a picture](http://bazbt3.github.io/images/blog_post_workflow.jpg)`
+  
 ![Link descriptive text for a picture](http://bazbt3.github.io/images/blog_post_workflow.jpg)
+
+### Image with clickable link to a page (nested Markdown):
+
+`[![Fishlegs](http://bazbt3.github.io/images/fishlegs.png)](http://bazbt3.10centuries.org/2014/02/02/a-sense-of-humour)`
+
+[![Fishlegs](http://bazbt3.github.io/images/fishlegs.png)](http://bazbt3.10centuries.org/2014/02/02/a-sense-of-humour)
+
+(Note that the page URL can be replaced with a link to the image to open in a new browser tab.)
 
 ---
 
