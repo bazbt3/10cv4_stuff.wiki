@@ -12,6 +12,20 @@ Access to the network, a haven away from the madness of larger networks, is curr
 
 ---
 
+## What is there to do?
+Note that some links require users to be logged in; also, that apps (link below) are being developed.
+
+* **A Social Network** - [chat.10centuries.org](https://chat.10centuries.org)
+* **Direct Messaging** - [admin.10centuries.org/messages/](https://admin.10centuries.org/messages/)
+* **Blogging** - [admin.10centuries.org/edit/](https://admin.10centuries.org/edit/) - blog post *and* static page types.
+* **Podcasting** - link as above. Attaching an audio file to a blog post or static page brings up an additional dialogue.
+* **Todo lists** - [admin.10centuries.org/todo/](https://admin.10centuries.org/todo/)
+* **File storage** - [admin.10centuries.org/files/](https://admin.10centuries.org/files/)
+* **Notes** - [admin.10centuries.org/notes/](https://admin.10centuries.org/notes/) - *(Not quite ready yet.)*
+* **A well-developed API** - [https://docs.10centuries.org](https://docs.10centuries.org) - (Use the hamburger menu to navigate the Docs.)
+
+(There is of course more to come.)
+
 ## Links:
 
 * [10Centuries](https://10centuries.org/) - the main site.
