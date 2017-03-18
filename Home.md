@@ -13,7 +13,7 @@ Access to the network, a haven away from the madness of larger networks, is curr
 ---
 
 ## What is there to do?
-Note that some links require users to be logged in; also, that apps (link below) are being developed.
+Note that most links require users to be logged in; also, that apps (link below) are being developed.
 
 * **A Social Network** - [chat.10centuries.org](https://chat.10centuries.org)
 * **Direct Messaging** - [admin.10centuries.org/messages/](https://admin.10centuries.org/messages/)
