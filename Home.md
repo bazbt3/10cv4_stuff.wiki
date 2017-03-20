@@ -32,3 +32,4 @@ Note that most links require users to be logged in; also, that apps (link below)
 * [[A list of apps & services|App-list]] - pretty up-to-date.
 * [[A guide to 10C Markdown|10cmarkdown]] - for when plain text simply isn't good enough!
 * [10c.larryanderson.org](http://10c.larryanderson.org) - a good collection of links by @larand.
+* [My App.net Wiki](https://github.com/bazbt3/appdotnet_stuff/wiki) - perhaps some historic perspective.
