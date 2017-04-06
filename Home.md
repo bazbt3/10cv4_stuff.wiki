@@ -22,7 +22,7 @@ Note that most links require users to be logged in; also, that apps (link below)
 * **Todo lists** - [admin.10centuries.org/todo/](https://admin.10centuries.org/todo/)
 * **File storage** - [admin.10centuries.org/files/](https://admin.10centuries.org/files/)
 * **Notes** - [admin.10centuries.org/notes/](https://admin.10centuries.org/notes/) - *(Not quite ready yet.)*
-* **A well-developed API** - [https://docs.10centuries.org](https://docs.10centuries.org) - (Use the hamburger menu to navigate these Docs.) Also, the start of [more complete API documentation,](https://github.com/matigo/10Cv4_docs/tree/master/api/en) a GitHub repo (collaboration, pull requests solicited.)
+* **A well-developed API** - [https://docs.10centuries.org](https://docs.10centuries.org) - (Use the hamburger menu to navigate these Docs.) Also, the start of [more complete API documentation,](https://github.com/matigo/10Cv4_docs) a GitHub repo (collaboration, pull requests solicited.)
 
 (There is of course more to come.)
 
