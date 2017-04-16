@@ -105,6 +105,4 @@ The quick brown fox¹ jumps over the lazy dog.
 
 ---
 
-
-
-I should really create a page at 10C for this.  Code blocks currently don't render correctly in Blurbs, I'll wait until it's fixed.
+I should really create a page at 10C for this.
